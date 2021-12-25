@@ -27,4 +27,4 @@
 11. Abecedno po naucnom radu, abecedno po prezimenu autora i po datumu.
 12. Mogu, to moze uraditi samo autor.
 13. Ne postoje.
-14. Osim log in prozora nemam nikakvih vise dodatnih zahtjeva.
+14. Osim log in prozora, aplikacija treba biti na 2 jezika (engleski i bhs).
